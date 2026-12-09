@@ -7,8 +7,10 @@ own brand. It wraps the existing, already-deployed routers and factories; nothin
 
 - Haven's platform fee is unchanged. Every trade is an ordinary trade through the existing HYPE router
   (curve coins) or quote2 router (coins quoted in an ERC-20, stock tokens such as hNVDA included), so the
-  pool hook charges the coin's trade fee exactly as on havenhl.xyz and the platform part keeps flowing to
-  the fee vaults and the FeeSplitter.
+  pool hook charges the coin's trade fee exactly as on havenhl.xyz and, except on stock-token-quoted coins,
+  the platform part keeps flowing to the fee vaults and the FeeSplitter. On stock-token-quoted coins,
+  platform fees collect in QuoteFees and are periodically swapped to HYPE by the StockFeeSweeper and sent
+  to the FeeSplitter.
 - On top of that, the integrator may charge `feeBps` (0 to `MAX_INTEGRATOR_FEE_BPS` = 100, i.e. 1%), paid
   straight to the `integrator` address in the trade's quote asset (HYPE or the quote token).
 - `integrator == address(0)` or `feeBps == 0` means no integrator fee. Above 100 bps the call reverts.
