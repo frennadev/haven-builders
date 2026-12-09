@@ -1,0 +1,22 @@
+{
+  "name": "@havenhl/stock-kit",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Builder kit for coins quoted in Haven stock tokens: runnable examples and a local fork sandbox, on @havenhl/sdk.",
+  "license": "MIT",
+  "type": "module",
+  "scripts": {
+    "sandbox": "tsx scripts/sandbox.ts",
+    "sandbox:node": "tsx scripts/sandbox.ts --keep",
+    "example": "tsx",
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run"
+  },
+  "devDependencies": {
+    "@types/node": "^22.10.0",
+    "tsx": "^4.19.2",
+    "typescript": "^5.6.3",
+    "viem": "^2.21.55",
+    "vitest": "^2.1.8"
+  }
+}

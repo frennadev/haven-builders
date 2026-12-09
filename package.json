@@ -1,0 +1,10 @@
+{
+  "name": "haven-builders",
+  "private": true,
+  "description": "Docs, SDKs and examples for building on Haven.",
+  "license": "MIT",
+  "scripts": {
+    "build": "npm run build --prefix sdk && npm run build --prefix widget",
+    "test": "npm test --prefix sdk && npm test --prefix widget && npm test --prefix stock-kit"
+  }
+}

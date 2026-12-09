@@ -1,0 +1,45 @@
+{
+  "name": "@havenhl/sdk",
+  "version": "0.1.0",
+  "description": "TypeScript SDK for Haven launches and trades on Elysium: create coins, quotes, buys and sells (with an optional integrator fee), status, price, chart and stock tokens.",
+  "license": "MIT",
+  "type": "module",
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js"
+    }
+  },
+  "files": [
+    "dist",
+    "README.md"
+  ],
+  "sideEffects": false,
+  "scripts": {
+    "build": "tsc -p tsconfig.build.json",
+    "test": "vitest run",
+    "typecheck": "tsc --noEmit"
+  },
+  "peerDependencies": {
+    "viem": "^2.21.0"
+  },
+  "devDependencies": {
+    "typescript": "^5.6.3",
+    "viem": "^2.21.55",
+    "vitest": "^2.1.8"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/frennadev/haven-builders.git",
+    "directory": "sdk"
+  },
+  "homepage": "https://github.com/frennadev/haven-builders/tree/main/sdk",
+  "bugs": {
+    "url": "https://github.com/frennadev/haven-builders/issues"
+  },
+  "publishConfig": {
+    "access": "public"
+  }
+}

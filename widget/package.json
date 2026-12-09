@@ -1,0 +1,59 @@
+{
+  "name": "@havenhl/widget",
+  "version": "0.1.0",
+  "description": "Embeddable, white-label launch form and trade panel for Haven on Elysium. React components plus a script-tag bundle.",
+  "license": "MIT",
+  "type": "module",
+  "main": "./dist/index.js",
+  "types": "./dist/types/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/types/index.d.ts",
+      "import": "./dist/index.js"
+    }
+  },
+  "files": [
+    "dist",
+    "README.md"
+  ],
+  "sideEffects": false,
+  "scripts": {
+    "build": "node scripts/build.mjs && tsc -p tsconfig.build.json && node scripts/fix-types.mjs",
+    "test": "vitest run",
+    "typecheck": "tsc --noEmit"
+  },
+  "peerDependencies": {
+    "@havenhl/sdk": "^0.1.0",
+    "react": ">=18",
+    "viem": "^2.21.0"
+  },
+  "devDependencies": {
+    "@types/react": "^19.0.2",
+    "@types/react-dom": "^19.0.2",
+    "esbuild": "^0.24.0",
+    "jsdom": "^25.0.1",
+    "preact": "^10.25.0",
+    "react": "^19.0.0",
+    "react-dom": "^19.0.0",
+    "typescript": "^5.6.3",
+    "viem": "^2.21.55",
+    "vitest": "^2.1.8"
+  },
+  "peerDependenciesMeta": {
+    "@havenhl/sdk": {
+      "optional": true
+    }
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/frennadev/haven-builders.git",
+    "directory": "widget"
+  },
+  "homepage": "https://github.com/frennadev/haven-builders/tree/main/widget",
+  "bugs": {
+    "url": "https://github.com/frennadev/haven-builders/issues"
+  },
+  "publishConfig": {
+    "access": "public"
+  }
+}
