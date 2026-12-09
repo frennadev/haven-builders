@@ -13,7 +13,7 @@ const me = env.account.address;
 
 step("Launch a coin quoted in hNVDA");
 const quote = haven.stockToken("hNVDA");
-// On a fork we can mint ourselves some stock tokens. On the real chain you'd hold them already.
+// On a fork we can give ourselves some stock tokens. On the real chain you'd hold them already.
 // A launch needs 0.001 of the quote for the factory's probe (it is returned in the same call).
 await dealStockToken(publicClient, quote.token, me, 1_000n * 10n ** 18n);
 
